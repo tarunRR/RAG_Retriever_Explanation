@@ -1,0 +1,7 @@
+[
+  {
+    "question": "What is Tarun full name?",
+    "expected_answer": "Tarun full name is TARUN KUMAR SINGH.",
+    "relevant_sources": ["Tarun_AIML_Architect.pdf"]
+  }
+]

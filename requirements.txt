@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-ollama
+langchain-text-splitters
+langgraph
+langsmith
+chromadb
+pymupdf
+python-dotenv
+typing-extensions

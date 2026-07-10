@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "pdf_rag": "./test.py:graph"
+  },
+  "env": "./.env"
+}
